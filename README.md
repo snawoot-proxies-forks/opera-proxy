@@ -1,9 +1,11 @@
+> [!IMPORTANT]
+> This is an **unofficial fork** of a project originally developed by Vladislav Yarmak ([@Snawoot](https://github.com/Snawoot)).
+> The repository was reconstructed from publicly available sources.
+>
+> It is **not affiliated with, endorsed by, or maintained by the original author**.
+
 opera-proxy
 ===========
-
-[![opera-proxy](https://snapcraft.io//opera-proxy/badge.svg)](https://snapcraft.io/opera-proxy)
-
-<img align="left" width="100" height="100" src="https://github.com/user-attachments/assets/aac4d29a-32b3-4e00-957c-3c7168228edc">
 
 Standalone Opera VPN client.
 
@@ -21,7 +23,7 @@ By default the application listens on 127.0.0.1:18080.
 
 #### Binaries
 
-Pre-built binaries are available [here](https://github.com/Snawoot/opera-proxy/releases/latest).
+Pre-built binaries are available [here](https://github.com/snawoot-proxies-forks/opera-proxy/releases/latest).
 
 #### Build from source
 
@@ -29,27 +31,6 @@ Alternatively, you may install opera-proxy from source. Run the following within
 
 ```
 make install
-```
-
-#### Docker
-
-A docker image is available as well. Here is an example of running opera-proxy as a background service:
-
-```sh
-docker run -d \
-    --security-opt no-new-privileges \
-    -p 127.0.0.1:18080:18080 \
-    --restart unless-stopped \
-    --name opera-proxy \
-    yarmak/opera-proxy
-```
-
-#### Snap Store
-
-[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/opera-proxy)
-
-```bash
-sudo snap install opera-proxy
 ```
 
 ## Usage
@@ -119,8 +100,3 @@ eu3.sec-tunnel.com,77.111.244.22,443
 | verbosity | Number | logging verbosity (10 - debug, 20 - info, 30 - warning, 40 - error, 50 - critical) (default 20) |
 | version | - | show program version and exit |
 | socks-mode | - | listen for SOCKS requests instead of HTTP |
-
-## See also
-
-* [Project wiki](https://github.com/Snawoot/opera-proxy/wiki)
-* [Community in Telegram](https://t.me/alternative_proxy)
